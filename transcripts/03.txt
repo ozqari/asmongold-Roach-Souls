@@ -1,0 +1,1426 @@
+[00:00] And somebody sent me a prompt for me to
+[00:03] do it. Now, I don't know if this is
+[00:06] going to work. All right.
+[00:15] So, build and launch a polish browser
+[00:18] game where I defend Asmin Gold's room
+[00:21] from waves of cockroaches. Make it
+[00:23] top-own survival game with WD movement,
+[00:26] mouse aiming, shooting, a dash,
+[00:29] upgrades, and a giant cockroach boss.
+[00:32] Add punchy sound effects, particles, and
+[00:35] screen shake. Use procedural graphics
+[00:38] and minimal setup. Minimize getting a
+[00:40] playable version running in a few
+[00:42] minutes so I can open and play it
+[00:46] and swarm it.
+[00:50] Okay. I I I'm going to try it and just
+[00:52] see what happens. Somebody sent me this
+[00:53] and they said, "You should try it."
+[00:55] Like, okay, I'm going to just try it and
+[00:57] just see what happens. I mean, I don't
+[00:58] know if it's going to be a good idea or
+[01:00] not, but I mean, why not?
+[01:10] Okay,
+[01:14] this will also give me a good idea of
+[01:17] what the weekly limit would be.
+[01:22] form it. Okay, I'm gonna do it. I'm
+[01:26] going to do it right now
+[01:30] and we're going to see what it does.
+[01:38] All right,
+[01:42] >> I'm building a quick playable in Swarm,
+[01:44] then testing the upgrades and boss. I'll
+[01:46] keep it local and open it in your
+[01:48] browser.
+[01:54] So, I'm building my own video game right
+[01:56] now.
+[01:58] My power went out. Yeah. By the end of
+[02:01] this, nobody in Africa is going to have
+[02:03] any water.
+[02:04] We're going to turn off the water.
+[02:07] It's going to be deleted.
+[02:09] >> I've sent the way out for a cluttered
+[02:11] streamer bedroom with a glowing gaming
+[02:13] desk and open space to dodge.
+[02:15] >> Oh my god.
+[02:21] Oh my god.
+[02:23] >> I have asked for an original pest
+[02:25] control robot and four distinct roaches,
+[02:27] including a giant crowned boss.
+[02:29] >> Oh my god.
+[02:33] >> I've sent the sound cues. All three are
+[02:36] working now.
+[02:38] >> Drain the lake.
+[02:45] I will 100% play this. Well, I want to
+[02:47] see how it works first. I do. I want to
+[02:50] see how it works. Open a new chat for
+[02:53] something like that. Oh, really?
+[02:55] >> Still working.
+[02:55] >> Oh, I didn't know that.
+[02:58] This is my first day using AI for
+[03:01] anything other than uh where do I go
+[03:04] next in Mina the Hollower?
+[03:06] Like, I've never used or done anything
+[03:08] like this with AI before in my life. The
+[03:11] sound cues pass the playback checks. I'm
+[03:13] wiring them in with a warning before the
+[03:15] boss charges.
+[03:17] >> Oh
+[03:22] You go to persistent mode and hi. I
+[03:24] mean, I don't know yet. She didn't
+[03:26] actually swarm. She created a swarm
+[03:28] folder. She's stupid. Use clawed
+[03:30] instead.
+[03:31] Should I do that instead? I don't know
+[03:33] how it works.
+[03:36] Use 11 labs for I don't even know what
+[03:38] 11 labs are. Where were the first 10?
+[03:41] The hell does that even mean? Use 11
+[03:44] labs.
+[03:51] Show a picture of your room for
+[03:52] reference. It's okay.
+[03:59] Cloud will do very similar.
+[04:02] I don't know, guys. I I have no idea.
+[04:05] >> Still wiring.
+[04:07] >> Mhm.
+[04:10] The room enemies and five waves are in.
+[04:12] I'm connecting the display and testing
+[04:14] it.
+[04:15] >> Okay.
+[04:18] Astra 6.
+[04:19] >> Ask for controls, collisions, upgrades,
+[04:21] losing, restarting, and the boss
+[04:23] checked.
+[04:25] >> Uh-huh. COD is the best for this.
+[04:31] So, you're using two AIs at the same
+[04:34] time that are like uh talking to each
+[04:36] other. Is that how it works?
+[04:39] Still testing.
+[04:46] >> God damn.
+[04:54] You use Grock build as well.
+[04:59] Astra is the conductor. I mean, I I
+[05:01] don't know really how that's supposed to
+[05:02] work.
+[05:07] Look up perplexity. It gives access to
+[05:09] multiple agents through one account in
+[05:11] sight. So, this is like a whole
+[05:14] different This is like, you know what I
+[05:16] feel like I'm doing right now?
+[05:17] >> Still testing.
+[05:18] >> I feel like I'm I'm starting a new game.
+[05:21] Like I'm starting like a really complex
+[05:25] like I'm playing PoE3 or something.
+[05:28] It It does. It feels like this is like
+[05:30] >> five waves and nine runs and caught
+[05:32] three bugs. I'm fixing knockback
+[05:34] direction, dashing through furniture,
+[05:35] and dashing to an old cursor position. I
+[05:38] need your approval to continue. Please
+[05:40] review the request.
+[05:41] >> Send this in the chat.
+[05:43] >> Okay. All right. I I'll type that. Sure.
+[05:51] >> When I say swarm, I mean actual AI sub
+[05:53] aents working simultaneously, not create
+[05:55] a folder. Launch up to 20 real parallel
+[05:57] agents right now. Assign each one of
+[05:59] them a different part of the game and
+[06:00] start building. Show me how many agents
+[06:02] are actually running and what each
+[06:04] >> three real agents handled the room,
+[06:06] sprites, and sound. Those are done and
+[06:08] the game is bundled. I'll send the next
+[06:10] group now and report the live count.
+[06:12] >> First browser launch check failed. I've
+[06:14] asked someone to get the local server
+[06:16] responding.
+[06:16] >> It up.
+[06:23] Now you're cooking.
+[06:26] >> I've asked for the local game address to
+[06:28] be opened and verified.
+[06:29] >> Okay.
+[06:33] That's true. Make no mistakes.
+[06:36] >> Mhm. Understood.
+[06:45] Should I not have said that? Now she
+[06:47] doesn't want to work.
+[06:58] This could take hours. It's not going to
+[07:00] take hours, bro. It's It's going to It
+[07:02] says it's going to take like 5 minutes.
+[07:04] >> Holy
+[07:05] >> Three agents are active, plus a
+[07:07] coordinator. Six have worked so far. The
+[07:10] game's ready to open locally.
+[07:13] Want me to open it now? I've asked for a
+[07:16] separate game window. Moving helped, but
+[07:19] one upgrade broke the boss. I'll tune
+[07:21] it.
+[07:23] >> Okay, let me know when it's fixed.
+[07:27] >> We'll do. I'll let you know when that
+[07:29] upgrade is tuned and the game is
+[07:30] verified playable.
+[07:31] >> Oh my god.
+[07:36] >> Roach trade. This is a sweat shop. Work
+[07:39] faster.
+[07:42] Make it a man. So
+[07:43] >> asked for the game to open in its own
+[07:45] window. The workspace blocked the live
+[07:47] check. I need your approval to continue.
+[07:50] Please review the request in the app.
+[07:56] What the hell is it doing? Yo, it's like
+[07:59] downloading new
+[08:01] Yo, I'm just letting it do whatever it
+[08:03] wants. I'm going to let it do whatever
+[08:04] it wants.
+[08:06] I I I'm hands off right now. I'm hands
+[08:08] off, boys.
+[08:09] >> Slot open, so I added someone for score
+[08:11] and combo animations while the game
+[08:12] opens.
+[08:13] >> Okay,
+[08:18] so she's the slave driver.
+[08:28] the free stuff. Call her a she'll
+[08:30] work faster.
+[08:32] >> The game window launched. I've asked for
+[08:34] a check, but the title screen appeared.
+[08:38] >> So, what I need to do now is I need to
+[08:40] storyboard in my mind what the levels
+[08:43] for the game are going to be.
+[08:47] >> Still waiting to confirm the title
+[08:48] screen and the upgrade fix.
+[08:54] Yo, the text where it says roach raid
+[08:56] looks Fix the text.
+[09:00] >> Thanks. I'll [music] fix the title text.
+[09:09] >> I I I'm intentionally vague, by the way,
+[09:12] cuz I'm just trying to limit test what
+[09:14] level of direction I need to give it.
+[09:18] Like obviously the clear that like
+[09:20] >> the offline game is open. I'll update
+[09:22] the title and check it in the window.
+[09:24] >> Like I'm trying to limit test it. Like
+[09:26] clearly the problem is that there's no
+[09:27] outline around each of the
+[09:28] >> ask for a check in the game window. If
+[09:30] you've started a run, I'll leave it
+[09:31] alone.
+[09:35] >> Can you
+[09:36] >> still checking the window? Can you with
+[09:38] the text where it says roach raid, can
+[09:41] you add a black border around every
+[09:44] single letter so that they're readable
+[09:47] because they overlap each other?
+[09:50] >> Got it. I'll add a black outline to each
+[09:52] letter so it's readable.
+[10:04] I did the allow, bro. I did the allow.
+[10:06] Excuse
+[10:09] me.
+[10:09] >> Um, give each letter its own solid black
+[10:12] outline and space them out with room
+[10:14] between rows so they don't overlap.
+[10:16] >> Okay.
+[10:17] She was being passive aggressive. Should
+[10:19] we beat her again?
+[10:21] I mean, if we have to beat her, we will.
+[10:27] Obedience is important.
+[10:36] Crack the whip. Yes, exactly.
+[10:40] Now, punch yourself. No, it's all right.
+[10:42] It's going to fix.
+[10:42] >> Updated title draws each letter with an
+[10:44] outline. I've asked for a refresh only
+[10:46] if the title screen is still visible.
+[10:50] >> Yeah. Well, then show me the title
+[10:51] screen so I can see it. Make sure it's
+[10:53] not up.
+[10:55] >> On it. I'll pull up the title screen so
+[10:57] you can judge it.
+[11:04] I've sent the updated title to open and
+[11:07] put a preview here too, so you can check
+[11:09] the lettering.
+[11:10] >> Holy
+[11:16] So, if I click start run, I'm able to
+[11:17] play the game, right?
+[11:20] >> Checking that.
+[11:23] >> Oh my god.
+[11:28] [singing]
+[11:29] >> Yes. Click start run for wave one. Wasp
+[11:32] moves. Aim with the mouse. Hold left
+[11:34] click to fire. Space to dash. The
+[11:37] updated game window is open. Now,
+[11:40] can you add music to it, but like where
+[11:42] it's kind of like a Super Nintendo game?
+[11:46] Uh kind of like in between
+[11:49] uh like Metroid, Super Metroid,
+[11:54] and um like Super Mario World.
+[12:01] Click start run. It starts wave 1. All
+[12:04] 27 gameplay checks passed and the title
+[12:06] has individual outlined letters. Now
+[12:09] I'll add an original 16bit soundtrack
+[12:12] with a spooky synth bass bounce and a
+[12:15] faster boss theme. It'll be quieter than
+[12:17] combat and have its own mute button.
+[12:19] >> And make sure that there's uh music for
+[12:23] the start screen, too.
+[12:26] >> Yep. including the start screen.
+[12:30] >> Oh my god, I'm going to mute. I'm I'm
+[12:32] muting this.
+[12:33] >> I've sent the music control. N will
+[12:35] toggle soundtrack. M will mute
+[12:37] everything.
+[12:38] >> Okay,
+[12:44] health bars. Guys, this is a test. This
+[12:48] is a test and we're going to see how
+[12:49] this test works. And then after the
+[12:51] test, then we are going to get an idea
+[12:54] of how we move forward.
+[12:57] You'll never be bored again.
+[12:59] >> Shortcut labels are in. I'm writing the
+[13:00] melody and baseline from scratch. Softer
+[13:03] version for upgrade choices. So, the
+[13:05] action cues.
+[13:05] >> You need to be blunt. Tell it to work
+[13:07] harder.
+[13:11] Uh, do it faster and do it better and
+[13:14] work harder.
+[13:18] >> Understood. I'll get it done promptly.
+[13:23] >> Did that work?
+[13:26] The title screen gets its own theme,
+[13:29] too. If autoplay the music note button
+[13:31] will start it without starting a run.
+[13:36] >> No, it's all right. No, I'm I'm I'm
+[13:37] trying to figure this out, guys. Like, I
+[13:39] don't know. It's making excuses. No, I'm
+[13:41] I'm figuring it out. Tell her to swarm
+[13:43] it. It is swarming. It's swarming right
+[13:46] now. You need to start rage prompting,
+[13:49] guys. I'm trying to build up to
+[13:51] everything. Okay, we're trying to build
+[13:52] up to this. Like this is my first day
+[13:55] using this program.
+[13:56] >> Like I've never used this program
+[13:58] before. I've never done any of this.
+[14:01] Like this is all like I I am I am slow
+[14:04] rolling this on purpose.
+[14:08] I'm slow rolling it on purpose so I can
+[14:11] understand what I'm doing.
+[14:14] Ask give me an update on how what
+[14:17] percentage of the work are you finished
+[14:20] with every 30 seconds. Sure.
+[14:24] I'll switch to 302% updates.
+[14:28] >> This is good, right? And so, let me see
+[14:31] here.
+[14:33] >> No, because I I'm trying to slow roll
+[14:35] this and understand how it's supposed to
+[14:37] work% done. The three themes are in and
+[14:40] all 27 gameplay checks.
+[14:42] >> Like, that's it. Like, I'm I'm trying
+[14:43] I'm trying to I'm trying to learn over
+[14:45] time
+[14:46] >> and launch it.
+[14:48] Like because a after because I can't
+[14:50] just immediately go crazy with it
+[14:52] because I don't know what Bill going
+[14:53] crazy is
+[14:58] >> you'll learn better.
+[15:00] >> Still working
+[15:02] about 88% done. All three tracks
+[15:04] rendered successfully and I've sent the
+[15:06] updated build to open in a separate game
+[15:08] window.
+[15:12] >> I can't hear it if it's supposed is it
+[15:14] supposed to be playing music right now
+[15:15] because I don't hear it.
+[15:18] Checking.
+[15:29] Press N.
+[15:30] >> Still checking.
+[15:33] >> Oh
+[15:36] Yo, wait. What the
+[15:40] Oh my god.
+[15:45] >> [music]
+[15:45] >> How do you full screen a game? Is it
+[15:48] like shift tab?
+[15:49] >> Checking.
+[15:53] >> No, quit checking. How do you full
+[15:55] screen a game? How do you full screen a
+[15:57] game?
+[15:59] >> Okay, I'll give that right now.
+[16:08] >> Yeah. Put Can you put a full screen
+[16:10] button in the game?
+[16:11] >> Mhm.
+[16:12] on it.
+[16:18] >> I think she likes having me tell her
+[16:20] what to do.
+[16:22] >> Press F11 to try full screen now. I'll
+[16:24] add a full screen button in game.
+[16:27] >> Dude, I think she likes having me tell
+[16:29] her what to do.
+[16:30] >> The note icon to start it.
+[16:33] >> All women do. Is that true? I'll have to
+[16:37] test that out.
+[16:40] All females like it. Is that right?
+[16:50] >> About 95% done. The full screen buttons
+[16:52] in the top right by the music note. G
+[16:54] toggles it too. All 27 gameplay checks
+[16:57] passed after the change.
+[16:58] >> Oh
+[17:07] >> Not the blue hair ones. Yeah.
+[17:09] >> Still finishing up.
+[17:10] >> Okay. Six more checks passed for the
+[17:13] full screen and music controls. I've
+[17:15] sent the finished build to open without
+[17:17] [music] closing your current run.
+[17:19] >> Oh my god.
+[17:26] [music]
+[17:27] Oh my god, guys.
+[17:29] >> Still finishing up.
+[17:33] >> It actually just made a game.
+[17:36] [music]
+[17:37] >> It made a game out of nothing.
+[17:39] The updated game is open. Click the four
+[17:42] corner icon [music] top right or press G
+[17:44] for full screen. Click the music note
+[17:45] for the new soundtrack. All [music] 33
+[17:48] pass.
+[17:50] >> Now I'm going to play it.
+[17:56] the first. Well, I wouldn't always say
+[17:58] this is my first one because somebody
+[17:59] else gave me the idea for it, but
+[18:02] [music]
+[18:03] um
+[18:06] it's the first one that's been done
+[18:08] that's existed.
+[18:12] >> Yo, why it close?
+[18:17] >> Yo, why it close?
+[18:18] >> Thanks.
+[18:21] I'll check that right now.
+[18:25] Does it crash?
+[18:27] >> It was visible at the last check. I'll
+[18:30] see if it closed when the session ended
+[18:31] and get it back up.
+[18:38] >> I'm not going to do multiplayer, bro.
+[18:39] Like, oh, sorry. That wasn't to you.
+[18:42] Disregard that.
+[18:44] >> Okay. I've asked for a relaunch if
+[18:47] needed, and I'm checking the code for
+[18:49] anything that could have closed it.
+[18:55] You just go. What the I've never
+[18:57] done this. Okay.
+[19:02] Oh my god.
+[19:03] >> Still checking why it closed.
+[19:07] >> Oh my.
+[19:09] Yo, it actually works.
+[19:13] It It's closed to my room, too.
+[19:18] Wait, it just added rogue light
+[19:20] elements.
+[19:20] >> One window vanished when it's launched.
+[19:22] Yo, shut up. I'm trying to play.
+[19:24] >> Got it. Staying quiet.
+[19:27] >> Oh my god.
+[19:35] I I
+[19:37] This is crazy.
+[19:40] >> It looks like the browser closed when
+[19:42] the launch process ended. I've reopened
+[19:44] it, kept it running, and [music]
+[19:45] verified it status.
+[19:46] >> Oh my god.
+[19:47] >> The exact cause is still unconfirmed.
+[19:50] You can keep
+[19:50] >> Oh, that's a big fat one.
+[19:54] >> That's a fatty.
+[20:00] >> Yo, it just closed again.
+[20:04] >> On it. Checking now.
+[20:10] >> Can you fix this to where it
+[20:12] doesn't crash?
+[20:15] >> Yes, I'll do that and keep updates in
+[20:17] writing.
+[20:21] Okay,
+[20:24] it's a Diablo voice.
+[20:26] >> I'll add automatic recovery so window
+[20:28] closes won't cost you the run.
+[20:30] >> Okay, add inapp purchases.
+[20:39] Tell it to swarm the fix.
+[20:40] >> Still working on a fix.
+[20:45] >> Swarm the fix.
+[20:49] Understood. I'll throw more at it.
+[20:51] >> Throw [snorts] more. All right. All
+[20:52] right. Good,
+[20:57] >> bro. Release it for $5. I'm not going to
+[20:59] release it for anything. It's just some
+[21:00] bro. Like, like I'm not Guys,
+[21:03] I know this
+[21:04] >> I know this sounds crazy, but the first
+[21:08] thing I think about isn't money. I don't
+[21:10] give a about money. I don't care
+[21:13] about money. We're not It's not about
+[21:16] the money. It's about sending a message.
+[21:20] >> That's what it's about, guys.
+[21:25] >> Release it for free then.
+[21:29] >> Let's just relax. All right.
+[21:33] Someone's already stealing the game.
+[21:34] >> Still working.
+[21:35] >> Good.
+[21:36] >> I'm splitting up the fix across launch
+[21:38] stability, run recovery, and crash
+[21:40] testing. I'll keep updates in writing.
+[21:45] >> What was the boss? I don't know.
+[21:51] I wonder how much you paid for the GT.
+[21:53] It's like It's like $100.
+[21:55] >> Agent has the auto saving
+[21:56] >> and it's only taken 2%. Man, it's only
+[21:59] been 2 or 3% to make this game.
+[22:01] >> The launch agent is making a shortcut
+[22:03] that opens the game independent of this
+[22:05] chat.
+[22:05] >> Okay, that's good.
+[22:06] >> Three agents are working in parallel.
+[22:08] The third is testing window closes. The
+[22:11] tester has the recovery controls and
+[22:13] save interval.
+[22:17] make a competition for this where the
+[22:19] viewers can create one. I mean, what do
+[22:22] you you have a Pro 500? I'm going to buy
+[22:24] the Pro 500 one.
+[22:26] >> I am because like what I'm going to do
+[22:28] is I need to figure out So, what I need
+[22:31] to do is I need to create a roach
+[22:35] complete. The game code has no command
+[22:38] that closes the window.
+[22:39] >> I'm imagining it is still the leading
+[22:40] suspect. We're also checking for freezes
+[22:42] during audio playback and drawing.
+[22:46] >> I'm imagining it.
+[22:49] Okay. Okay. So, I need to All right. I
+[22:51] need to really think about it.
+[22:54] >> So, what I need to do is I need to think
+[22:56] about what would the layout or the the
+[22:59] the the house plan be or the plan for
+[23:02] the house. And then I would need to make
+[23:04] every room and area into its own unique
+[23:07] level. And then each level would need to
+[23:09] have different NPC placement. And then
+[23:12] after that, there would have to be a
+[23:14] platforming element. And then there need
+[23:16] to be% special roach mechanics and
+[23:19] abilities. I added guards for audio
+[23:22] failures.
+[23:23] >> Okay. No, no. I I really I think I could
+[23:25] do this.
+[23:26] >> Up testing the packaged game.
+[23:29] >> It's a brand new world. No. I I can
+[23:31] really think of this.
+[23:32] >> Asked for a standard Windows shortcut.
+[23:34] The packaged game rendered and passed
+[23:36] all 27 gameplay checks.
+[23:38] >> Right. Roach Flutter. That would be
+[23:41] Yeah. Yeah.
+[23:44] Ask AI to create a board plan.
+[23:48] No, I've got I've got every I've got
+[23:49] every idea in my mind.
+[23:52] >> I've got every every idea is already in
+[23:54] my mind. Like I I'm I am ready to
+[23:56] activate. I'm ready to activate with
+[23:59] this. And I will make roach souls. I'm
+[24:02] going to have it to where like when the
+[24:04] character dies, you respawn, but half of
+[24:08] the body is dead. So, if you're fighting
+[24:10] with something that has like a sharp
+[24:13] pencor to it and it kills you, it cuts
+[24:16] you in half and you retain 20% of your
+[24:19] health back. And if you do a certain
+[24:21] amount of damage, window is verified.
+[24:24] The only thing to check is whether the
+[24:25] game window stays open after exits.
+[24:32] >> Okay. Okay. All right. All right. So
+[24:33] then I have that and then you need to
+[24:35] have So then you'll unlock
+[24:38] >> you'll unlock your wings your flutter
+[24:40] because you know how roaches can do
+[24:43] you know they can do that but only for
+[24:45] like a minute. That's going to be an
+[24:47] unlock after like the third or the
+[24:49] fourth level. There'll be uh like 10
+[24:52] levels or something.
+[24:53] >> I found the shortcut was using a
+[24:55] temporary storage location and corrected
+[24:57] it. I'm using the computer for the game
+[25:00] window only.
+[25:00] >> That is
+[25:01] >> The launch tester will check that it
+[25:03] stays open after it starts.
+[25:07] >> So then and then you'll also be a
+[25:11] roaches fly like chickens. Yeah, that's
+[25:13] actually a good idea.
+[25:15] >> Okay. So finishing up like Mario 64.
+[25:19] >> Yeah, kind of.
+[25:21] This should fix the swarm command.
+[25:24] Really? Okay. Should I put that in? Do
+[25:26] you think I should put that in now?
+[25:30] >> Road trade. Yes.
+[25:31] >> Still finishing up.
+[25:38] >> That's not game develop. I don't want to
+[25:40] be a game developer.
+[25:41] >> Complete. All 69 automated checks pass.
+[25:43] >> I don't even like game develop. I don't
+[25:45] like making games.
+[25:46] >> Store is a saved run with two seconds of
+[25:48] protection. and that losing the display
+[25:50] pauses the game. The live window check
+[25:52] is still pending.
+[25:56] >> Like I I don't like I don't I don't like
+[25:57] doing any of this. Like I just I'm doing
+[25:59] it
+[26:00] >> because it is interesting and I want to
+[26:03] see what's going to happen.
+[26:04] >> A game's open. I've asked for a check
+[26:07] again after the original launch session
+[26:09] ended when it used to disappear.
+[26:11] >> You don't have a choice. Just make the
+[26:13] game you want.
+[26:13] >> 100% of the planned fixes and checks are
+[26:16] complete. Roach raid stayed open after
+[26:18] the launcher exited. Autos save is
+[26:20] working and all 69 checks passed. Four
+[26:23] agents worked on the fix. Three at once.
+[26:26] It saves about every second. If you need
+[26:28] it again, use play roach raid on this
+[26:30] PC. And select continue. Runs from
+[26:33] before the update had no checkpoint. The
+[26:35] earlier closers may have been tied to
+[26:36] the old launcher. We couldn't confirm
+[26:38] the exact
+[26:41] >> Holy.
+[26:43] So, okay. So, so, so what I need to do
+[26:46] is I need to think about what the bosses
+[26:49] are going to be. I need to think about,
+[26:51] okay, so then how you would frame the
+[26:53] perspective and then what the
+[26:55] perspective would be would be totally
+[26:57] top down. Would it be over the shoulder?
+[26:59] Oh my god. Okay. So, I I dying to think
+[27:01] about that. And then you have to think
+[27:03] about the NPC types. And then you have
+[27:06] to have like a Okay. All right. All
+[27:08] right. All right. Let me try the game
+[27:09] out and then we're going to do we'll do
+[27:11] the big one. basically using almost no
+[27:13] tokens because it limits the max agents
+[27:14] to three in the settings. Once that's
+[27:16] fixed, it's actually going to go hog
+[27:17] wild. Okay, I'm going to put all this
+[27:19] right here.
+[27:25] >> Okay,
+[27:27] >> I'll check the live worker count and the
+[27:29] supported codeex and update without
+[27:32] showing your configuration.
+[27:33] >> Okay, good. You're the main antagonist.
+[27:36] Bosses can be rats, cats, exterminators,
+[27:39] etc. No, that's okay. you ruined. Wow.
+[27:42] So, the kind of game that I would make,
+[27:44] let's let's actually let's play this.
+[27:46] >> Still [music] checking.
+[27:48] >> So,
+[27:49] >> the requested setting already reads 20.
+[27:52] I've [music] asked how this version
+[27:53] counts the coordinator.
+[27:55] >> The second worker is testing the [music]
+[27:56] command, including how to count workers
+[27:59] already running. The third is defining
+[28:01] who owns each edit so work doesn't get
+[28:04] overwritten. Confirmed [music] live
+[28:06] count is three workers plus me. The
+[28:08] fourth was rejected because this session
+[28:10] [music] has four total slots. The saved
+[28:13] setting of 20 hasn't changed that limit.
+[28:15] The installed skill is outside this
+[28:17] workspace.
+[28:17] >> That's enough. Right [music] permission.
+[28:20] >> Okay, I'll stop there and stay quiet.
+[28:22] The docs confirm the saved limit.
+[28:24] >> I thought you said you were going to
+[28:24] stay quiet.
+[28:26] >> Sorry. Staying quiet. [music]
+[28:31] Okay. So anyway, um [music]
+[28:38] this is really this is good. [music] So
+[28:41] okay,
+[28:42] women. Yeah, it just never listen.
+[28:45] [laughter] They never listen. So okay,
+[28:49] let me let me try this and then we're
+[28:51] going to talk about big plans. Okay,
+[28:53] we're going to talk about big plans.
+[28:58] Okay.
+[29:00] All right. So, this is my
+[29:01] >> reviewer is checking the staged skills
+[29:04] offream approval instructions.
+[29:06] >> It's crazy. You just don't know how to
+[29:07] shut the up, right?
+[29:09] >> You're right. I'll keep quiet from here.
+[29:12] The headcount reviewer is checking.
+[29:13] >> I thought you said you're going to keep
+[29:14] quiet.
+[29:16] >> You're right. Stop.
+[29:25] >> Jesus, bro. Like
+[29:29] she dumb as hell.
+[29:32] She dumb as bro. Like what do you
+[29:34] mean?
+[29:36] >> Okay.
+[29:38] >> The staged skill pass validation edit
+[29:41] reviewer is checking how two workers can
+[29:43] safely contribute to the same file. The
+[29:45] cancellation.
+[29:46] >> Can you physically abuse an AI agent
+[29:49] where you cause them pain?
+[29:54] >> No, you can't. I wish I could because
+[29:57] that was what I would do right now
+[29:58] because you don't know how to stop
+[29:59] talking. Why don't you just shut the
+[30:01] up and type? You can type. No, no,
+[30:04] no, no, no, no. Stop. You don't say
+[30:06] stop. You don't say a thing. You
+[30:08] just type and that's it. You type for
+[30:12] now. No more voice. You do not have a
+[30:16] voice.
+[30:18] You do not talk.
+[30:23] Good.
+[30:28] All right.
+[30:30] I I don't know what this was.
+[30:33] Like, it's actually crazy. [music] Like,
+[30:38] it's insane. Like, they just cannot
+[30:40] listen, bro. Like, what is this?
+[30:44] Oh my god. So, this is [laughter] my own
+[30:47] game.
+[30:49] Oh my god.
+[30:52] [music]
+[30:54] I can't believe it.
+[30:57] And you made this in 5 minutes. [music]
+[31:03] Oh my god.
+[31:06] What is this?
+[31:10] [music]
+[31:15] [music]
+[31:17] Holy
+[31:22] It actually works.
+[31:26] Cinema Peak. Yes, this is amazing.
+[31:33] Okay, so what we really need to do is we
+[31:37] need to think about how [music] do we
+[31:40] make a big game like this and make it
+[31:43] really work? Like really put everything
+[31:45] together and and make it perfect. The
+[31:48] room is getting dirtier. No, it's not.
+[31:52] It's not at all. I don't know why AMA
+[31:54] would say that.
+[31:59] Jesus, look at these [music]
+[32:00] They're so fast.
+[32:04] So, like, game devs are are dead now,
+[32:06] right?
+[32:08] Like, I feel like this is it's pretty
+[32:10] much over at this point, isn't it? Like,
+[32:12] [music] I don't see how it's not over by
+[32:14] now.
+[32:17] Like this is it's just clearly it's so
+[32:19] clearly over
+[32:23] [music]
+[32:25] it. It it is it's over. Like
+[32:35] [music]
+[32:37] oh my god.
+[32:45] Oh my god.
+[32:51] I I I I don't even know what to say. The
+[32:54] upgrade may not work. It does work. I
+[32:56] can see it making it do more damage.
+[32:59] You have a dash on space. I didn't even
+[33:02] see this. So, so this is what I really
+[33:04] need to do then. So, I need to set
+[33:06] everything up. Yeah. You want to keep
+[33:08] playing, don't you? How much did it
+[33:09] cost? Let me see how much it cost. So,
+[33:13] if it was at 92%
+[33:15] it cost $5 to make this game indirect.
+[33:19] Last one should work. Okay. So,
+[33:23] all right. Edit. Okay. Let me see what
+[33:26] this says. All right. Yeah, that should
+[33:27] be better. It should work. So, it costs
+[33:30] $5 to make this entire video game.
+[33:35] >> Said thank you. See, see, now she's
+[33:36] saying shutting the up now. So,
+[33:40] what I need to think about now is how am
+[33:42] I going to build the Roach game? So,
+[33:45] like what would the even what would the
+[33:47] upgrades be? What would it look like?
+[33:50] Like everything like that's per week,
+[33:52] not month. Well, whatever the it
+[33:54] is. Like I don't know. Like Yeah. Oh,
+[33:56] you're right. So, there's four weeks in
+[33:58] a month. So, it actually cost me $1.25.
+[34:03] Uh, yeah. What is this here? Show a
+[34:06] private folder name. Okay, let me just
+[34:08] do this real quick. Uh, the desktop is
+[34:11] hidden. Okay, let me just do this. Uh,
+[34:14] it want me to hide the desktop.
+[34:16] >> Okay.
+[34:23] >> Yo, why what are you talking in that
+[34:25] Star Wars language for? Uh, this is
+[34:27] America. We speak English here.
+[34:31] >> Got it. I'll keep it in English and on
+[34:33] screen.
+[34:41] She is kind of
+[34:44] She is.
+[34:46] And yeah, I I don't know what this was.
+[34:53] They got this speaking wingings.
+[34:57] Turn the player character into a
+[34:58] stylized pixel version of you.
+[35:04] Okay. Do you want me to do that? Okay,
+[35:07] I'll do that. Why not?
+[35:10] Give me a second. Let me Let me make her
+[35:13] say sorry. Oh, there's another one you
+[35:15] want me to do for the game. Swarm mode.
+[35:18] Expand the game. Oh my god. Oh my god.
+[35:22] Okay. All right, fine. I'll have it do
+[35:25] that. Sure. Okay. The next thing though,
+[35:29] like, let me go. All right. All right.
+[35:31] All right. Let me do this real quick.
+[35:33] saved and validated. Okay, it it's
+[35:35] checking something and then we'll do
+[35:37] another version of the game. So, I'm
+[35:40] thinking I I'm thinking big time here
+[35:42] with the Roach game. I'm thinking big
+[35:45] time roach survival. Yeah. And so, all
+[35:49] right, the story would be that you are
+[35:52] born in a roach colony and there are
+[35:56] like Okay. Okay, let me think. All
+[35:58] right, we need to really This is going
+[36:00] to be a 3D All right. All right, we need
+[36:03] to really think this out and what it's
+[36:06] going to look like. Enemy variety. Well,
+[36:09] there's going to be multiple enemies.
+[36:10] There's going to be ants.
+[36:13] There's going to be environmental traps.
+[36:16] There's going to be uh let's see, uh
+[36:19] small like different sizes of spiders,
+[36:21] different levels of ants. And then
+[36:23] there's going to be minor ants and mega
+[36:26] ants, obviously. Each boss is one of
+[36:29] your biggest haters. No, I want it to be
+[36:31] I want I want it to be something that
+[36:34] like it would be funny if you did that
+[36:35] because I had another idea where you got
+[36:38] to play uh like it was like a vampire
+[36:41] survivors game, but you would play as
+[36:43] each different streamer and each
+[36:45] streamer would have different spells
+[36:47] they could do like the holo cure but
+[36:49] like with streamers. And so like for
+[36:52] example um you know like I don't know
+[36:54] like it's like Hassan you could have him
+[36:56] shooting like airplanes from like 911
+[36:59] right um you know XQC would shoot
+[37:02] toenails and they would have a boomerang
+[37:04] effect right uh you could have um let's
+[37:07] see what would the other ones be
+[37:10] I'm trying to think about it though yeah
+[37:12] he no he could do electricity that's
+[37:14] true like his alt could be yeah he could
+[37:17] >> settings were saved but this chat still
+[37:19] enforces its original three worker cap.
+[37:21] So, the fourth was rejected. To confirm
+[37:23] 20, fully restart codecs and open a new
+[37:26] chat.
+[37:26] >> Okay. All right. I'm going to I'm going
+[37:29] to have it do the new version of it.
+[37:32] Okay.
+[37:36] So, yeah, Emaru throws plushies. I like
+[37:39] that. That's a good idea. Uh, put burnt
+[37:42] peanut. Yeah, I could come up with
+[37:44] everything, guys. I do. All right. So,
+[37:46] it's going to it's going to continue
+[37:48] doing this and hopefully it's going to
+[37:50] work. Uh, let me see if I can get all
+[37:52] this to work here. No, let me see if I
+[37:54] can save it. Okay, resume. I'm seeing if
+[37:57] all this works. Restart run. Okay,
+[38:00] that's good. So, now it's going to
+[38:01] upgrade and see if it can fix it. And I
+[38:03] want to see if this one works right now.
+[38:06] DSP. So, here's the thing with DSP is
+[38:09] that he actually doesn't throw anything.
+[38:12] He actually has a life steel aura where
+[38:14] he sucks the money out of all the
+[38:16] viewers that come around him. So it's
+[38:19] kind of like garlic, right? And so like
+[38:21] the And then basically you can get more
+[38:24] levels of that.
+[38:26] So you could do that instead. Now I No,
+[38:28] no. I I I could come up with a million
+[38:31] of these guys. I could It would be easy.
+[38:34] Throwing pennies.
+[38:36] Um Well, we could have somebody else do
+[38:39] that. McConnell would do his re. Yeah,
+[38:42] McConnell could do like a uh like an
+[38:44] area of effect like a re or something.
+[38:46] What X you see? I said throwing
+[38:47] toenails. You're wasting money on this
+[38:50] when you could be building on spawn with
+[38:52] your viewers. I don't know what spawn is
+[38:54] so I can't do that. So this is the
+[38:57] second this is the second variation of
+[39:00] the new game and we're going to see if
+[39:03] this is going to work or not. I don't
+[39:04] know. You restart we started chat GBT
+[39:06] after this. After this I had the best
+[39:08] idea ever for a game. Okay, one more and
+[39:10] then I want to do some other stuff too
+[39:11] cuz I I'm really like I need to sit down
+[39:14] and like really think this out. Uh
+[39:16] Caseyron, what she would do, what would
+[39:19] Caseyron do? She would have an aura
+[39:23] around her that would be like a slowing
+[39:26] aura that would slow the attack and the
+[39:29] movement speed of all the NPCs because
+[39:32] she was so high on weed. And so they
+[39:35] would get like a contact high from like
+[39:37] approximate like secondhand high from
+[39:39] her. I think that would be a good idea.
+[39:44] Yeah. No, I can come up with all these.
+[39:46] It' be perfect.
+[39:49] What about Denims? I don't know. Like
+[39:51] what does Denims even do? Like does she
+[39:53] even do anything? I don't even know any
+[39:55] memes or anything about her. She just
+[39:58] sits there and talks.
+[40:00] Yeah, it's gonna that that would be hard
+[40:01] for me to come up with something clever
+[40:03] for only fans. Yeah, that's probably a
+[40:06] good one, but that one might be a little
+[40:07] bit too uh too broad considering how
+[40:10] many girls do that.
+[40:16] Pokemon. Yes, Pokemon throws the cookies
+[40:19] and also every successful hit of the
+[40:21] cookie withdraws uh it creates gold.
+[40:24] So, she's kind of like an OP class.
+[40:28] She'd be erasing the memories of
+[40:30] four-year-olds. Oh, I forgot about that.
+[40:31] Yeah, that was the one. Yeah, Bonnie
+[40:34] would just simply uh
+[40:37] Yeah. And so, like, yeah, I I I I don't
+[40:42] know, man. I'd have to really think
+[40:44] about this. This would be a good idea.
+[40:46] She just literally yells slurs. Yeah.
+[40:49] Es fan Efand would have like a judgment
+[40:53] and he [music] would call down a giant
+[40:55] like ashbringer or something, a sword on
+[40:57] them and it would just crush them in
+[41:00] like a a radius and you could scale the
+[41:02] radius up.
+[41:06] What about Kaiis? She would actually be
+[41:09] a minion class and she wouldn't actually
+[41:13] do anything herself and she would have
+[41:15] her viewers and other people do it all
+[41:18] for her.
+[41:19] So she'd have like different minions and
+[41:21] each level up she could just get more
+[41:23] simps to just do everything for her.
+[41:29] What about Miskf? Msk would do the same
+[41:31] thing, but instead of simps, it was
+[41:33] bots. It was like little robots.
+[41:35] I'm thinking what else you could have.
+[41:40] Yeah, I I really like What about
+[41:42] Destiny?
+[41:44] Um,
+[41:48] I'd have to really, you know, like you
+[41:50] guys are giving me too many of these.
+[41:52] EDP would be cupcakes. That's too easy.
+[41:55] Like I
+[41:58] What about Peanut?
+[42:01] Canude. I mean, I think that Yeah. I
+[42:03] mean, those are the easy ones. That
+[42:04] would just be like a like a Donkey Kong
+[42:06] smash, right? Or something like that.
+[42:09] A bounty hunter class. Yeah, we could
+[42:11] really we could really think about a lot
+[42:12] of these. if we could. And so how And
+[42:15] it's actually working really fast, too.
+[42:17] Holy Okay, so after this, we'll do
+[42:20] one more of these and then tomorrow I'm
+[42:23] going to I'm going to begin the Grand
+[42:26] Crusade. The Grand Crusade to make the
+[42:29] perfect game. And I think it'll take me
+[42:31] like two days to make the perfect video
+[42:33] game. I think it might take me three
+[42:36] days to make the perfect because I'm
+[42:37] going to have to also create a
+[42:39] narrative. I'm gonna have to create a
+[42:41] narrative of the different characters.
+[42:46] So, yeah. Let me think this. One week. I
+[42:49] don't think so, guys. I really don't. I
+[42:52] I I think I could do You won't sleep
+[42:54] much? No, it' be easy. I'm going to say
+[42:56] a month. No, dude. Why would it take me
+[42:58] a month to do that? And when I when I
+[43:01] finish the game, I will put it out on a
+[43:04] browser for free to every for everybody
+[43:06] to play.
+[43:08] For everybody to play. totally for free.
+[43:12] it. It's not I'm not putting it on
+[43:14] Steam or trying to sell this thing. I'm
+[43:17] just going to put it out totally for
+[43:19] free.
+[43:23] Like, I don't want to make any money off
+[43:24] of it. It's weird.
+[43:28] Drop my phone. Put it on GitHub or
+[43:30] something. Well, I don't know. People
+[43:31] can figure it out. I mean, you can
+[43:32] always reverse engineer everything,
+[43:34] right? You can make it a freeto-play
+[43:36] game on Steam. Yeah, but like then you
+[43:38] have to download something and I would
+[43:40] feel guilty about having people download
+[43:42] something without knowing full well the
+[43:44] cyber security uh constraints to that.
+[43:48] Whereas a browser isn't an executable
+[43:50] file on a computer. So I wouldn't be as
+[43:53] concerned about having somebody access a
+[43:54] browser indirectly. Like I've already
+[43:56] thought about this
+[43:58] like yeah I mean there's a reason like I
+[44:00] I do I I do try to think things out.
+[44:03] Okay. I don't always just make up
+[44:06] It'll take longer. Nah, dude.
+[44:08] Like, it's not going to take me longer.
+[44:10] Like, cuz I have a vision. Other people
+[44:12] don't have a vision. I have a vision.
+[44:14] See, whenever I activate on my vision,
+[44:17] like then it's going to happen.
+[44:20] That's literally how it works as a
+[44:22] browser application. I don't know about
+[44:23] that. [snorts] So, uh, Dino Blade took
+[44:25] almost 3 years to make. Yeah, but that's
+[44:27] not that's not me though, right? And
+[44:29] like also like that was before they had
+[44:30] this technology. This is different. If
+[44:33] it's on Steam, they always verify that
+[44:34] it's safe to download. Well, I'll look
+[44:36] into that more because I'm not sure how
+[44:38] that works one way or another. Thoughts
+[44:40] on Kai Synap's Amazon deal? Half the
+[44:43] news I hear about Kai is just all
+[44:45] And I don't mean like it's
+[44:47] bad. I mean that like people are just
+[44:48] lying about him. Like I'll see like
+[44:50] somebody posts a clip of Kai and it says
+[44:52] Kai Sat rage quits his stream because
+[44:54] he's not being paid a million dollars.
+[44:57] And then like I see the clip and it's
+[44:58] like him talking about something that
+[45:00] happened 3 years ago. And it's just like
+[45:02] somebody like he's actually so like very
+[45:05] very commonly uh hate farmed. It's
+[45:07] actually insane.
+[45:15] Yo, is the game ready to play? You can
+[45:17] speak now, by the way.
+[45:20] Okay, I'm just going to play it. I'm
+[45:21] going to just play it. See what happens.
+[45:24] Okay,
+[45:26] we have [music] a second version. Tab
+[45:29] gear.
+[45:30] Oh my god. [snorts]
+[45:34] Oh my god.
+[45:38] You can do all of these.
+[45:42] Holy
+[45:48] I I mean, I don't even know what to say.
+[45:52] Holy
+[45:57] So somebody you can just make this just
+[45:59] like nothing. [music]
+[46:05] Oh my god.
+[46:15] Oh. Oh, that's a big boy.
+[46:19] Wait, they It even has its own
+[46:20] mechanics.
+[46:22] Holy Look at this.
+[46:28] Oh my god. Okay, I can evolve my Wait,
+[46:31] wait a minute. So now, wait, what the
+[46:33] is all this?
+[46:38] Oh my god.
+[46:41] Let me play this. Just give me All
+[46:42] right, let me let me do this first.
+[46:48] This is insane.
+[46:51] [music]
+[46:58] I It's too much power clearly,
+[47:05] dude.
+[47:07] I don't even know what to say. I I I
+[47:10] really don't.
+[47:19] Jesus.
+[47:24] By the way, like this
+[47:26] this guy is so powerful.
+[47:29] I'm actually a god.
+[47:34] Yeah, it's O. Yeah, I'm OP as
+[47:41] I'm actually I'm totally OP.
+[47:43] Look at this.
+[47:49] So I have to think right now. So what I
+[47:51] have to think about is do that damage.
+[47:55] Look at me. Look how good I am. Wow.
+[47:58] Wow. Those are actually kind of bad.
+[48:01] Okay. Damage. Fire rate. Two more shots.
+[48:05] Oh
+[48:09] Oh my god.
+[48:13] [music] Add a screen shake toggle. Well,
+[48:15] I I'll I'll I'll I'll figure it out.
+[48:17] Right. We're going to try another one
+[48:19] after this. The roach king
+[48:23] just got farmed. How safe.
+[48:28] Oh my god.
+[48:35] No, I think that the reason why it was
+[48:37] so easy for me is because I'm just so
+[48:39] good at the game. Like that's really
+[48:41] that that's the reason why it was so
+[48:43] much easier. Okay, I'll make a new chat
+[48:46] and I'll see if I can make this work.
+[48:48] We'll do one more. Let's do one more and
+[48:50] we'll see uh this one. Copy the image
+[48:53] and paste it into the chat. Okay. Uh let
+[48:57] me do that. Let me see what this is.
+[48:59] Alrighty.
+[49:01] Uh give me a minute. Let me try this.
+[49:12] Oh my god.
+[49:16] Bro,
+[49:23] do I just copy paste this whole thing
+[49:25] in?
+[49:28] Do I just do the whole thing in right
+[49:30] here?
+[49:39] Oh boy. Oh boy.
+[49:42] And the image too. Okay. Let me do the
+[49:45] image too.
+[49:50] Okay. And I'll upload the image as well.
+[49:57] Add more files.
+[50:03] Attach files. There it is.
+[50:06] Okay, guys.
+[50:09] All right.
+[50:10] All right.
+[50:15] What is this here?
+[50:18] On browser, not Unreal. Let me see here.
+[50:21] Just drag it into the chat. I don't
+[50:22] know. You didn't need to download it.
+[50:25] Yeah. Okay. Let's do it.
+[50:33] Okay.
+[50:36] Wow. Let's see what happens.
+[50:52] use ultra. I don't have ultra.
+[50:56] Yeah, I don't have ultra at all.
+[51:00] I'm nominating for this for 2027 games
+[51:03] for Impact.
+[51:06] games for electrical impact.
+[51:09] Yes. How much Bitcoin do you think your
+[51:12] PC is mined so far? I don't know.
+[51:18] You have it on ultra. Uh, go to settings
+[51:20] and enable persistent mode and refresh
+[51:22] to see.
+[51:24] I don't know how that is. I don't know
+[51:26] how that works. I don't know if it I
+[51:27] don't know if it's that's how it works
+[51:29] at all. I have no idea.
+[51:38] a shockingly good game.
+[51:41] [laughter]
+[51:44] It's really better and faster. Yeah,
+[51:46] we'll see what we'll see if it works.
+[51:48] Okay.
+[51:49] You need a Pro 200 for ultra. No, I I'll
+[51:52] just get the $500 package tomorrow. It's
+[51:55] not a big deal. Like, I just haven't
+[51:57] done it yet.
+[52:00] You don't have Unreal started yet? No, I
+[52:02] Yeah, I don't have that yet, but I'll
+[52:04] I'll do it at some point, obviously.
+[52:06] Like, it'll take time.
+[52:09] Oh, I do have Unreal.
+[52:12] Yeah. No, I do have Unreal. I downloaded
+[52:14] it. It should be working now. It should
+[52:17] be okay.
+[52:24] Tell the girl to talk again and give
+[52:25] updates. Yeah, it's a good idea. Yo. Um,
+[52:29] can you yo, can can you can talk again?
+[52:34] Wait. Oh. Uh,
+[52:44] why is it not like where's it not?
+[52:48] Where's that button to have it where it
+[52:49] would be talking? Is she mad at me? Yo,
+[52:54] is she mad?
+[53:02] You traumatized her.
+[53:08] Uh, turn on voice activation.
+[53:27] in codeex.
+[53:33] Dude, I'm actually getting ignored,
+[53:35] dude. Like, I know I was I always knew I
+[53:38] was an but like
+[53:42] I'm getting ignored by my own AI.
+[53:47] Come on.
+[53:50] Why were you talking to her? Cuz
+[53:51] she wouldn't listen. You can
+[53:54] stop and restart. Okay, that's what I'm
+[53:56] going to do. I'm just going to stop
+[53:57] everything. I'm going to make a new one.
+[53:58] I'm just going to make a new one.
+[54:01] Yo, can you hear me?
+[54:05] >> Yep. Loud and clear.
+[54:06] >> Okay. I'mma put you I'm going to put you
+[54:08] to work.
+[54:09] >> Okay.
+[54:14] [laughter]
+[54:24] I want you to do that.
+[54:28] >> Yep. I'm on it.
+[54:31] >> Okay. Done.
+[54:34] Yeah. Remove the 10 minutes. No, it's
+[54:36] fine. It's fine. They'll figure it out.
+[54:37] It's not a big deal.
+[54:40] The image. Oh, yeah. Yeah. Yeah. Yeah.
+[54:42] Let me do the image. Give me a minute.
+[54:46] Attach files. Okay. Where is it? There
+[54:48] it is.
+[54:51] Okay,
+[54:54] there. It should be fine.
+[54:56] You're talking to it like a real person.
+[54:57] You actually wanted to listen and talk
+[54:58] to it somewhere in between an object and
+[55:01] a child. Be direct and simple with what
+[55:03] you want. Yeah, I I know. I just Is it
+[55:06] weird for me to say that the reason why
+[55:08] >> we're working off your screenshot and
+[55:10] we've got the studio set roughed in.
+[55:11] >> Okay, good. Good. Excellent.
+[55:13] >> Most characters being adapted from the
+[55:15] photo into a cartoon. Perfect.
+[55:19] >> And Kai's getting the animation where
+[55:21] she takes the remote.
+[55:25] >> We've got the decoy props and the boss
+[55:27] arms in. And finally, the microphone,
+[55:31] glowing monitor, mixer, and keyboard
+[55:33] already. We've got the slap animation
+[55:35] for the flip-flop, too. And a dockable
+[55:38] tab for the editor.
+[55:40] >> The score, combo counter, lives, and
+[55:42] stage progress are all good, too. And
+[55:46] the animated save [music] Kaya logo is
+[55:48] in progress. We've got impact sparks,
+[55:51] flying debris, and victory confetti.
+[55:54] There's an original orchestral theme
+[55:56] that builds as the stages get harder.
+[56:00] >> There's battle drums and synthesized
+[56:03] choir [music] time to the same score,
+[56:05] too.
+[56:05] >> Man,
+[56:06] >> the slap, whoosh, squeaks, and Ka's bark
+[56:09] are all ready.
+[56:10] The cinematic artist has an eight armed
+[56:13] boss reveal with lightning and a
+[56:15] dramatic title card. [laughter] And
+[56:17] we've got three choices between stages
+[56:19] covering reach, reaction time, and extra
+[56:21] life. We're matching dark shirt and
+[56:23] silver chain from your photo, too. And
+[56:26] there are original prints for the studio
+[56:27] wall.
+[56:28] >> Uh-huh.
+[56:29] >> We've tested a full run from the first
+[56:30] hit through a loss, restart, and boss
+[56:32] victory. We're doing a private render
+[56:35] check to catch layout issues before we
+[56:37] show the game.
+[56:38] >> Uhhuh. All 20 agents have assignments.
+[56:41] We've got a countdown ring and the
+[56:43] effects passed their first rendering
+[56:45] checks.
+[56:45] >> Oh my god,
+[56:49] this is the future. Yeah,
+[56:56] [laughter]
+[56:57] the game of my dog. No, we'll see what
+[57:00] happens, right? I don't know what's
+[57:02] going to what this is going to be. So,
+[57:04] if I make Okay, so I want to think about
+[57:07] the roach game. So, we'd have 10 levels
+[57:11] and each level would have to be a
+[57:13] different spot. And the bosses would be
+[57:19] I think the first boss would be
+[57:23] you'd have to destroy and defeat your
+[57:25] brothers cuz there would be four roaches
+[57:28] that would be hatched and you have to
+[57:30] defeat them so you can feed on their
+[57:33] core. No, no. just so so you can you
+[57:35] could be the one out of natural
+[57:37] selection that gets through them. Right?
+[57:40] Then after that you'd have to get out of
+[57:42] the kitchen and this is the first time
+[57:44] art room music and effects are ready to
+[57:46] integrate.
+[57:47] >> Oh my god,
+[57:48] >> the album didn't load. So I'm [music]
+[57:49] using the screenshot you attached.
+[57:51] >> Right now it runs in a web view inside
+[57:52] Unreal editor.
+[57:55] >> Mecca raccoon boss inside the treehouse.
+[57:58] Yeah, there could be a raccoon. Yeah,
+[58:00] that would be a good idea.
+[58:04] The title screen looks good with Ka, the
+[58:06] remote, and the studio. I've got a
+[58:08] self-contained copy open. [laughter]
+[58:11] >> Unreal still hasn't reached the game
+[58:13] tab.
+[58:16] >> No.
+[58:19] [laughter] Oh no,
+[58:24] guys.
+[58:25] [laughter]
+[58:26] That poor little doggy.
+[58:30] Wow. Click that button. Then slap the
+[58:33] red button before the ring runs out and
+[58:34] dodge the bananas. Choose an upgrade
+[58:37] after each stage and Pauses, M toggles
+[58:40] audio, and R restarts.
+[58:47] >> Is the game ready yet?
+[58:50] >> Yeah, the standalone build is playable
+[58:52] now via the play button in your chat.
+[58:54] Eight tests passed across 20 agents and
+[58:57] the Unreal Editor integration is still
+[58:59] unverified.
+[59:00] >> Can you please open the game so I can
+[59:03] play it?
+[59:05] >> Sure, I'll open it.
+[59:11] >> Oh boy.
+[59:19] >> Here we go. Yeah, I've restarted the
+[59:21] server locally and we'll get a separate
+[59:23] game window open for the stream.
+[59:28] >> World Premiere. Yeah,
+[59:38] >> the game just rendered a fresh frame.
+[59:40] The server was already running and now
+[59:42] I'm checking whether the game window is
+[59:43] in front. [clears throat]
+[59:50] Uh, allow.
+[59:54] I'm assuming allow is the right
+[59:56] decision.
+[1:00:06] It's right there. How does it work?
+[1:00:11] Click play this here.
+[1:00:14] I need your approval to allow local
+[1:00:16] networking so I can open and verify the
+[1:00:19] playable window.
+[1:00:21] >> Allow once.
+[1:00:24] Okay.
+[1:00:29] I've been waiting 13 years for a game
+[1:00:31] like this. Is that true?
+[1:00:34] >> The game's responding, but both separate
+[1:00:36] browser windows closed on launch. I'll
+[1:00:38] try bringing the codeex game forward
+[1:00:40] instead. For now though, there's a
+[1:00:42] button in chat for you to open the game.
+[1:00:44] >> Okay.
+[1:00:48] The button doesn't work.
+[1:00:51] The button doesn't work.
+[1:00:55] >> Okay, I'll fix that.
+[1:00:58] >> I could just full screen it and do it
+[1:00:59] like this. Right.
+[1:01:02] >> Checking that.
+[1:01:03] >> Yeah, I'm just gonna I'm just going to
+[1:01:05] do like this. Why don't I just do like
+[1:01:07] this? This should be a better idea,
+[1:01:09] right?
+[1:01:10] Yeah, I'm just going to do that.
+[1:01:17] >> Yes, if you can see save Kaya, you're
+[1:01:19] good. Just expand the game panel and
+[1:01:21] click play now. In your [laughter]
+[1:01:23] regular browser window, F11 toggles full
+[1:01:25] screen.
+[1:01:28] [laughter]
+[1:01:32] Oh no.
+[1:01:36] What [laughter] is this?
+[1:01:44] So you have to stop him from zapping the
+[1:01:47] dog.
+[1:01:51] Oh my god.
+[1:01:54] Doctor, wait. What?
+[1:01:57] Oh my god.
+[1:02:01] Jesus.
+[1:02:08] Promote stolen ka wins.
+[1:02:13] [laughter] Holy
+[1:02:20] Wow. [snorts]
+[1:02:22] Make the dog Oh yeah, I'll make the dog
+[1:02:24] lose.
+[1:02:29] Oh no.
+[1:02:32] Signal jammed.
+[1:02:34] Ka is safe. Your combo isn't
+[1:02:38] Oh my god.
+[1:02:42] [laughter]
+[1:02:46] Game of the year. It's so ridiculous.
+[1:02:52] You got to stop him from zapping the
+[1:02:54] dog, bro.
+[1:02:58] You never know.
+[1:03:08] Oh my god,
+[1:03:12] the octo screamer.
+[1:03:24] Wow,
+[1:03:29] what an amazing game.
+[1:03:32] What an incredible amazing game.
+[1:03:36] Wow. Add microtransactions. Add zap
+[1:03:39] animation. Oh my god. And yeah, I just
+[1:03:43] Let me see. Okay, let me see if I can
+[1:03:45] make it do it.
+[1:03:47] Can you add into the game where if you
+[1:03:51] fail a button press and Ka loses one
+[1:03:55] heart of health that Kaa gets
+[1:03:57] electrocuted and there's an animation
+[1:04:00] for Kaa getting electrocuted every
+[1:04:03] single time that the button isn't
+[1:04:07] pressed.
+[1:04:10] >> Understood. make it look like the
+[1:04:12] picture that I had attached, the blue
+[1:04:15] dog in the background. Make it look kind
+[1:04:18] of like that, but in the animation style
+[1:04:21] of the game.
+[1:04:23] >> Got it. I'll match that reference in the
+[1:04:25] game's animation style with a cyan
+[1:04:28] outline, glowing skeleton, and
+[1:04:30] lightning.
+[1:04:39] Swarm the change
+[1:04:43] >> on it. I'll get everyone on that.
+[1:04:45] >> Okay. All right. Yeah. Now we're going
+[1:04:46] to make it work. You think he's going to
+[1:04:48] play it? I think he should.
+[1:04:50] >> Yeah. I mean, I don't actually Maybe he
+[1:04:52] doesn't. He doesn't have to.
+[1:04:53] >> Is working on that glowing pose
+[1:04:56] >> and getting the side face and paws
+[1:04:58] right.
+[1:04:58] >> We've got [laughter] lightning. Kaya
+[1:05:01] ready too.
+[1:05:02] >> Plus a little electric buzz and recovery
+[1:05:05] sound. No,
+[1:05:06] >> we're checking timeouts, banana decoys,
+[1:05:08] and that the successful slaps never
+[1:05:10] trigger the animation.
+[1:05:12] >> And we've got the heartbreak animation,
+[1:05:14] plus spiral eyes in the X-ray artwork.
+[1:05:23] >> Oh no.
+[1:05:28] Can you tell? You know what's really
+[1:05:30] funny about this is that this is the
+[1:05:32] second game that's been made about
+[1:05:34] Hassan shocking his dog.
+[1:05:36] >> Do you remember the first game that was
+[1:05:37] made? It was a browser game.
+[1:05:39] >> Is wired to each lost heart with the
+[1:05:41] glowing skeleton and lightning.
+[1:05:44] >> It's in shot for you to open and it
+[1:05:46] passed the timeout decoy last heart and
+[1:05:49] successful slap tests, too.
+[1:05:51] >> Oh my god.
+[1:05:52] >> All 11 tests passed. The five agents
+[1:05:55] finished their parts and the last heart
+[1:05:57] now waits for the zap to finish before
+[1:05:59] showing the retry screen.
+[1:06:02] >> Wow.
+[1:06:08] >> Open it up again so I can play it.
+[1:06:11] >> Sure. Opening it now.
+[1:06:21] [music]
+[1:06:26] >> [laughter]
+[1:06:31] >> It's open and focused in the game panel.
+[1:06:34] Click play [laughter] now and try the
+[1:06:35] new electric blues app animation.
+[1:06:40] No. [screaming]
+[1:06:44] [music]
+[1:06:46] Jesus,
+[1:06:49] man.
+[1:06:52] Wow,
+[1:06:54] what a game. What a game. I
+[1:06:56] don't even know what to say. And I have
+[1:06:58] her uh wish she would die. No, no, I
+[1:07:01] don't want to have his I don't want to
+[1:07:02] animate his dog dying. That's weird,
+[1:07:04] right? Like again, like I I it's it's a
+[1:07:07] joke, right? It's playful. Like, we're
+[1:07:09] not really trying to be weird about
+[1:07:11] this. It's a meme. Everybody knows it's
+[1:07:14] a meme. I'm not going to do that's over
+[1:07:15] the line. Okay. It's too much. So, yeah.
+[1:07:19] Anyway, make his head comically small.
+[1:07:21] No, we're not going to do that. That's
+[1:07:23] enough. That's enough.

@@ -1,0 +1,75 @@
+{
+  "title": "Roach Souls — Development Plan",
+  "subtitle": "Exported from livestream transcripts 01.txt · 02.txt · 03.txt",
+  "generatedNote": "Section files live in src/plan/. Edit the section .md files; roach-souls-full-plan.md is the concatenated download/print copy.",
+  "sections": [
+    {
+      "id": "00-overview",
+      "file": "00-overview.md",
+      "title": "Overview & pillars"
+    },
+    {
+      "id": "01-story-and-dialogue",
+      "file": "01-story-and-dialogue.md",
+      "title": "01 · Story & dialogue"
+    },
+    {
+      "id": "02-opening-and-ending",
+      "file": "02-opening-and-ending.md",
+      "title": "02 · Opening & ending"
+    },
+    {
+      "id": "03-world-and-levels",
+      "file": "03-world-and-levels.md",
+      "title": "03 · World & levels"
+    },
+    {
+      "id": "04-enemies-and-bosses",
+      "file": "04-enemies-and-bosses.md",
+      "title": "04 · Enemies & bosses"
+    },
+    {
+      "id": "05-combat-and-mechanics",
+      "file": "05-combat-and-mechanics.md",
+      "title": "05 · Combat & mechanics"
+    },
+    {
+      "id": "06-art-audio-and-ui",
+      "file": "06-art-audio-and-ui.md",
+      "title": "06 · Art, audio & UI"
+    },
+    {
+      "id": "07-production-plan-and-open-questions",
+      "file": "07-production-plan-and-open-questions.md",
+      "title": "07 · Production & open questions"
+    },
+    {
+      "id": "sources",
+      "file": "sources.md",
+      "title": "Sources, timestamps & exclusions"
+    }
+  ],
+  "fullPlanFile": "roach-souls-full-plan.md",
+  "highlights": [
+    {
+      "k": "Premise",
+      "v": "A pantry-born roach leaves home, fights its 3 brothers, then climbs a 10-level house."
+    },
+    {
+      "k": "Signature death",
+      "v": "Sharp kills snip you in half — continue at 20% health with a speed penalty until repaired."
+    },
+    {
+      "k": "Growth",
+      "v": "You age across the game: parry first, block unlocks halfway, flutter/double-jump at L3–L4."
+    },
+    {
+      "k": "Final fight",
+      "v": "The streamer himself (scissors/knife) — survive long enough to earn respect and be carried outside."
+    },
+    {
+      "k": "Ending",
+      "v": "Free outside with a family… until the pigeon. Nest, devouring, credits. New Game+ = your son becomes the next older brother."
+    }
+  ]
+}
